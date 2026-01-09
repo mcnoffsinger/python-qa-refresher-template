@@ -1,4 +1,4 @@
 def withdraw(balance, amount):
-    if amount > balance:
+    if amount < balance:
         return balance
     return balance - amount
